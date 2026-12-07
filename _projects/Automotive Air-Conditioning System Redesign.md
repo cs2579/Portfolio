@@ -146,7 +146,7 @@ $$
 \dot{m} = 0.06724 \text{ kg/s}
 $$
 
-This represents an approximately 33.65% increase in refrigerant mass flow compared with the original R-134a system.
+This represents an 33.65% increase in refrigerant mass flow compared with the original R-134a system.
 
 ### 5. Compressor Power
 
@@ -161,7 +161,7 @@ $$
 $$
 
 $$
-\dot{W}_c \approx 1.98 \text{ kW}
+\dot{W}_c = 1.98 \text{ kW}
 $$
 
 ### 6. Coefficient of Performance
@@ -177,7 +177,7 @@ COP_R = \frac{6.50}{1.9784}
 $$
 
 $$
-COP_R \approx 3.29
+COP_R = 3.29
 $$
 
 The redesigned system exhibits a lower coefficient of performance than the original R-134a system.
@@ -232,7 +232,7 @@ $$
 \frac{11.67}{10.19} = 1.145
 $$
 
-Therefore, the redesigned system requires an approximately **14.5% increase in compressor displacement** to maintain the original cooling capacity.
+Therefore, the redesigned system requires an **14.5% increase in compressor displacement** to maintain the original cooling capacity.
 
 ## Results and Performance Comparison
 
@@ -255,9 +255,9 @@ The following table summarizes the calculated performance of the redesigned syst
 
 ### Compressor Design
 
-The conversion to R-1234yf resulted in an approximately 33.65% increase in the required refrigerant mass flow rate.
+The conversion to R-1234yf resulted in an 33.65% increase in the required refrigerant mass flow rate.
 
-Assuming constant compressor speed and volumetric efficiency, the compressor displacement would need to increase by approximately 14.5% to maintain the original cooling capacity.
+Assuming constant compressor speed and volumetric efficiency, the compressor displacement would need to increase by 14.5% to maintain the original cooling capacity.
 
 ### Expansion Valve
 
@@ -265,13 +265,13 @@ The increased refrigerant mass flow rate and altered operating pressures suggest
 
 ### Energy Efficiency
 
-Although the redesigned system maintained the required cooling capacity of 6.50 kW, compressor power increased by approximately 10.52%, while the coefficient of performance decreased by 9.49%.
+Although the redesigned system maintained the required cooling capacity of 6.50 kW, compressor power increased by 10.52%, while the coefficient of performance decreased by 9.49%.
 
 These results demonstrate a trade-off between refrigerant selection and system energy efficiency under the specified operating conditions.
 
 ### Condenser Performance
 
-The condenser heat-rejection requirement increased by approximately 2.27%, indicating that the redesigned system must accommodate a slightly greater thermal load.
+The condenser heat-rejection requirement increased by 2.27%, indicating that the redesigned system must accommodate a slightly greater thermal load.
 
 ## Conclusion
 
