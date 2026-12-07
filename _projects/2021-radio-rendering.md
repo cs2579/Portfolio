@@ -7,7 +7,7 @@ technologies:
   - Vapor-Compression Refrigeration
   - Engineering Design
 featured: true
-image: /assets/images/ac-system.jpg
+image: /assets/images/refrigeration-cycle.jpg
 imagealt: Schematic of an automotive vapor-compression refrigeration system
 ---
 
@@ -76,6 +76,166 @@ Using the R-1234yf refrigerant property tables, I determined the thermodynamic p
 - **State 4 → State 1: Evaporation.** The refrigerant absorbs heat at constant pressure, providing the required cooling capacity of 6.50 kW.
 
 These thermodynamic state properties formed the basis for calculating the refrigeration effect, required mass flow rate, compressor power, coefficient of performance, and component sizing requirements.
+## Sample Engineering Calculations
+
+The following calculations demonstrate how the thermodynamic state properties were used to evaluate the performance of the redesigned R-1234yf refrigeration system.
+
+### 1. Compressor Pressure Ratio
+
+The compressor pressure ratio was calculated using the saturation pressures at the condenser and evaporator temperatures.
+
+$$
+r_p = \frac{P_2}{P_1}
+$$
+
+$$
+r_p = \frac{13.02}{3.73} = 3.49
+$$
+
+Compared with the original R-134a pressure ratio of 3.64, the redesigned system operates at a slightly lower pressure ratio.
+
+### 2. Actual Compressor Discharge Enthalpy
+
+Using the specified compressor isentropic efficiency of 75%, the actual discharge enthalpy was calculated.
+
+$$
+\eta_c = \frac{h_{2s}-h_1}{h_2-h_1}
+$$
+
+Rearranging:
+
+$$
+h_2 = h_1 + \frac{h_{2s}-h_1}{\eta_c}
+$$
+
+$$
+h_2 = 366.52 + \frac{388.59-366.52}{0.75}
+$$
+
+$$
+h_2 = 395.95 \text{ kJ/kg}
+$$
+
+### 3. Refrigeration Effect
+
+The refrigeration effect represents the heat absorbed per unit mass of refrigerant in the evaporator.
+
+$$
+q_e = h_1-h_4
+$$
+
+$$
+q_e = 366.52-269.85
+$$
+
+$$
+q_e = 96.67 \text{ kJ/kg}
+$$
+
+### 4. Required Refrigerant Mass Flow Rate
+
+To maintain the specified cooling capacity of 6.50 kW, the required refrigerant mass flow rate was determined using an energy balance across the evaporator.
+
+$$
+\dot{m} = \frac{\dot{Q}_e}{h_1-h_4}
+$$
+
+$$
+\dot{m} = \frac{6.50}{96.67}
+$$
+
+$$
+\dot{m} = 0.06724 \text{ kg/s}
+$$
+
+This represents an approximately 33.65% increase in refrigerant mass flow compared with the original R-134a system.
+
+### 5. Compressor Power
+
+The required compressor power was determined using the steady-state energy balance.
+
+$$
+\dot{W}_c = \dot{m}(h_2-h_1)
+$$
+
+$$
+\dot{W}_c = 0.06724(395.95-366.52)
+$$
+
+$$
+\dot{W}_c \approx 1.98 \text{ kW}
+$$
+
+### 6. Coefficient of Performance
+
+The refrigeration coefficient of performance measures the cooling provided relative to the required compressor power.
+
+$$
+COP_R = \frac{\dot{Q}_e}{\dot{W}_c}
+$$
+
+$$
+COP_R = \frac{6.50}{1.9784}
+$$
+
+$$
+COP_R \approx 3.29
+$$
+
+The redesigned system exhibits a lower coefficient of performance than the original R-134a system.
+
+### 7. Condenser Heat Rejection
+
+Applying conservation of energy to the entire refrigeration cycle:
+
+$$
+\dot{Q}_c = \dot{Q}_e+\dot{W}_c
+$$
+
+$$
+\dot{Q}_c = 6.50+1.9784
+$$
+
+$$
+\dot{Q}_c \approx 8.48 \text{ kW}
+$$
+
+### 8. Compressor Displacement Requirements
+
+The compressor inlet volumetric flow rate was calculated using the refrigerant's specific volume.
+
+$$
+\dot{V}_1 = \dot{m}v_1
+$$
+
+$$
+\dot{V}_1 = (0.06724)(0.0482)
+$$
+
+$$
+\dot{V}_1 = 0.003241 \text{ m}^3/\text{s}
+$$
+
+Converting to cubic meters per hour:
+
+$$
+\dot{V}_1 \approx 11.67 \text{ m}^3/\text{h}
+$$
+
+Assuming constant compressor speed and volumetric efficiency:
+
+$$
+\frac{V_{d,yf}}{V_{d,134a}} =
+\frac{\dot{V}_{1,yf}}{\dot{V}_{1,134a}}
+$$
+
+$$
+\frac{V_{d,yf}}{V_{d,134a}} =
+\frac{11.67}{10.19} = 1.145
+$$
+
+Therefore, the redesigned system requires an approximately **14.5% increase in compressor displacement** to maintain the original cooling capacity.
+
 ## Results and Performance Comparison
 
 The following table summarizes the calculated performance of the redesigned system relative to the original R-134a system.
