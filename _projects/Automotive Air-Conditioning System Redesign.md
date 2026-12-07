@@ -17,8 +17,6 @@ As part of MAE 2210: Thermodynamics at Cornell University, I evaluated the redes
 
 The objective was to determine how changing the refrigerant affects system performance and component design while maintaining the same cooling capacity and operating temperatures.
 
-This project applied thermodynamic property tables, conservation of energy, compressor isentropic efficiency, and refrigeration cycle analysis to a practical engineering problem.
-
 ## Design Requirements
 
 Both refrigeration systems were evaluated under identical operating conditions to isolate the effects of changing the refrigerant.
