@@ -54,7 +54,28 @@ The analysis involved:
 - Comparing compressor displacement requirements.
 
 The calculated state properties were subsequently used to determine the required refrigerant mass flow rate, compressor power, coefficient of performance, and condenser heat rejection.
+## R-1234yf Thermodynamic State Properties
 
+Using the R-1234yf refrigerant property tables, I determined the thermodynamic properties at each state of the vapor-compression refrigeration cycle. An additional theoretical state, State 2s, was evaluated to account for the compressor's isentropic efficiency of 75%.
+
+| Property | State 1 | State 2s | State 2 | State 3 | State 4 |
+|---|---:|---:|---:|---:|---:|
+| Pressure (bar) | 3.73 | 13.02 | 13.02 | 13.02 | 3.73 |
+| Temperature (°C) | 5 | 50 | >50 | 50 | 5 |
+| Phase | Saturated vapor | Two-phase mixture | Superheated vapor | Saturated liquid | Two-phase mixture |
+| Enthalpy (kJ/kg) | 366.52 | 388.59 | 395.94 | 269.85 | 269.85 |
+| Entropy (kJ/kg·K) | 1.5987 | 1.5987 | — | — | — |
+| Specific volume (m³/kg) | 0.0482 | — | — | — | — |
+| Vapor quality | 1.000 | 0.9722 | N/A | 0.000 | 0.3959 |
+
+### Refrigeration Cycle Processes
+
+- **State 1 → State 2: Compression.** The refrigerant enters the compressor as saturated vapor and is compressed to the condenser pressure. The actual discharge enthalpy is determined using the specified compressor isentropic efficiency.
+- **State 2 → State 3: Condensation.** The refrigerant rejects heat at constant pressure, leaving the condenser as saturated liquid.
+- **State 3 → State 4: Expansion.** The refrigerant passes through an isenthalpic expansion valve, reducing its pressure and producing a liquid-vapor mixture.
+- **State 4 → State 1: Evaporation.** The refrigerant absorbs heat at constant pressure, providing the required cooling capacity of 6.50 kW.
+
+These thermodynamic state properties formed the basis for calculating the refrigeration effect, required mass flow rate, compressor power, coefficient of performance, and component sizing requirements.
 ## Results and Performance Comparison
 
 The following table summarizes the calculated performance of the redesigned system relative to the original R-134a system.
