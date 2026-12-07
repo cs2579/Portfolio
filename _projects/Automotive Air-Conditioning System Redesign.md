@@ -195,7 +195,7 @@ $$
 $$
 
 $$
-\dot{Q}_c \approx 8.48 \text{ kW}
+\dot{Q}_c = 8.48 \text{ kW}
 $$
 
 ### 8. Compressor Displacement Requirements
@@ -217,7 +217,7 @@ $$
 Converting to cubic meters per hour:
 
 $$
-\dot{V}_1 \approx 11.67 \text{ m}^3/\text{h}
+\dot{V}_1 = 11.67 \text{ m}^3/\text{h}
 $$
 
 Assuming constant compressor speed and volumetric efficiency:
