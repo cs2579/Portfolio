@@ -283,4 +283,4 @@ Through this analysis, I developed a stronger understanding of vapor-compression
 
 ## Supporting Calculations
 
-[View full thermodynamic calculations]({{ "/assets/thermodynamic-calculations.pdf" | relative_url }})
+[View full thermodynamic calculations]({{ "/assets/assets/images/thermo-calcs.pdf" | relative_url }})
