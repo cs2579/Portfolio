@@ -100,6 +100,146 @@ $$
 | Warren | Aluminum | 210.5 | 42.18 |
 
 The aluminum Warren truss exhibited the lowest preliminary structural mass. Consequently, I selected this configuration for further deflection and self-weight analysis.
+
+## Deflection Analysis
+
+The unit-load method was used to determine the vertical displacement at the central upper joint, F, of the aluminum Warren truss.
+
+A virtual downward unit load was applied at joint F, and the method of joints was used to determine the corresponding virtual internal member forces.
+
+![Unit-load method calculations]({{ "/assets/images/unit_method.jpeg" | relative_url }})
+
+*Figure 7. Virtual loading conditions and internal member force calculations.*
+
+The vertical deflection was calculated using the principle of virtual work:
+
+$$
+\delta_F = \sum_{i=1}^{11}\frac{N_i n_i L_i}{A_i E_i}
+$$
+
+Where:
+
+- $N_i$ = Actual internal member force
+- $n_i$ = Normalized virtual member force
+- $L_i$ = Member length
+- $A_i$ = Cross-sectional area
+- $E_i$ = Young's modulus
+
+### Initial Deflection
+
+Using an initial cross-sectional area of 210.5 mm² and a Young's modulus of 70 GPa, I calculated the vertical deflection under pedestrian loading.
+
+![Initial deflection calculations]({{ "/assets/images/deflection-1.jpeg" | relative_url }})
+
+*Figure 8. Initial vertical deflection calculations excluding structural self-weight.*
+
+$$
+\delta_F = 14.70 \text{ mm}
+$$
+
+The initial deflection was below the maximum allowable vertical deflection of 25 mm.
+
+To improve the accuracy of the structural model, I incorporated the weight of each structural member into the external loading conditions.
+
+The weight of each member was calculated using its material density, cross-sectional area, and length.
+
+$$
+W_i = \rho A_i L_i g
+$$
+
+Half of each member's weight was distributed to each of its connecting joints. The support reactions and internal member forces were then recalculated.
+
+![Warren truss self-weight analysis]({{ "/assets/images/Warren_selfweight.jpeg" | relative_url }})
+
+*Figure 9. Updated joint loading conditions and internal member forces accounting for structural self-weight.*
+
+### Deflection Including Self-Weight
+
+![Deflection including structural self-weight]({{ "/assets/images/deflection-2.jpeg" | relative_url }})
+
+*Figure 10. Updated vertical deflection calculations incorporating pedestrian loading and structural self-weight.*
+
+The inclusion of structural self-weight increased the vertical deflection at joint F from approximately 14.70 mm to 14.92 mm.
+
+## Factor of Safety Analysis
+
+Following the inclusion of structural self-weight, I reevaluated the factor of safety using the maximum internal member force.
+
+$$
+FS = \frac{\sigma_{\text{yield}}}{\sigma_{\max}}
+$$
+
+Substituting the axial stress equation:
+
+$$
+FS = \frac{\sigma_{\text{yield}}A}{F_{\max}}
+$$
+
+For the initial cross-sectional area of 210.5 mm²:
+
+$$
+FS = \frac{(95)(210.5)}{10160.77}
+$$
+
+$$
+FS = 1.968
+$$
+
+Although the initial design satisfied the deflection requirement at joint F, the inclusion of structural self-weight reduced the yielding factor of safety below the required minimum of 2.0.
+
+## Design Iteration and Optimization
+
+To address this limitation, I increased the cross-sectional area from 210.5 mm² to 220 mm².
+
+This required recalculating the structural mass, member self-weight, support reactions, internal member forces, and vertical deflection.
+
+![Revised Warren truss self-weight calculations]({{ "/assets/images/warren-selfweight.jpeg" | relative_url }})
+
+*Figure 11. Revised structural analysis using a cross-sectional area of 220 mm².*
+
+### Final Deflection Analysis
+
+![Final deflection calculations]({{ "/assets/images/deflection-3.jpeg" | relative_url }})
+
+*Figure 12. Final vertical deflection calculations following cross-sectional area optimization.*
+
+The revised design produced a vertical deflection at joint F of approximately:
+
+$$
+\delta_F = 14.29 \text{ mm}
+$$
+
+The revised yielding factor of safety was calculated as:
+
+$$
+FS = \frac{(95)(220)}{10168.02}
+$$
+
+$$
+FS = 2.055
+$$
+
+The revised design satisfied both the yielding factor of safety requirement and the vertical deflection limit at joint F.
+
+6. Final results
+## Final Results and Performance Comparison
+
+The following table summarizes the performance of the aluminum Warren truss throughout the iterative design process.
+
+| Performance Parameter | Initial Design | Revised Design |
+|---|---:|---:|
+| Cross-sectional area (mm²) | 210.5 | 220 |
+| Total structural mass (kg) | 42.18 | 44.08 |
+| Maximum internal force (kN) | 10.161 | 10.168 |
+| Maximum axial stress (MPa) | 48.27 | 46.22 |
+| Yielding factor of safety | 1.968 | 2.055 |
+| Vertical deflection at F (mm) | 14.92 | 14.29 |
+| Yielding requirement | Fail | Pass |
+| Deflection requirement at F | Pass | Pass |
+
+Increasing the cross-sectional area by approximately 4.51% allowed the design to satisfy the yielding requirement while reducing vertical deflection and maintaining a relatively low structural mass.
+
+Additional verification of compression member buckling and cross-sectional geometry is necessary before establishing the overall structural safety of the bridge.
 ## Structural Analysis
 
 ### Assumptions and Load Distribution
