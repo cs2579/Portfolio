@@ -53,7 +53,7 @@ The Warren truss consists of 11 structural members arranged in a series of trian
 
 The Warren configuration reduces the number of structural members and total material length compared with the Pratt design.
 
-![Warren truss free-body diagram]({{ "/assets/images/Warren-1.jpeg" | relative_url }})
+![Warren truss free-body diagram]({{ "/assets/images/Warren-new.jpeg" | relative_url }})
 
 *Figure 3. Warren truss geometry and external support reactions.*
 
@@ -139,10 +139,7 @@ $$
 
 The initial deflection was below the maximum allowable vertical deflection of 25 mm.
 
-To improve the accuracy of the structural model, I incorporated the weight of each structural member into the external loading conditions.
-
-The weight of each member was calculated using its material density, cross-sectional area, and length.
-
+I then added the self weight of the members.
 $$
 W_i = \rho A_i L_i g
 $$
