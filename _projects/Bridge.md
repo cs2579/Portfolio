@@ -221,8 +221,11 @@ The revised design satisfied both the yielding factor of safety requirement and 
 
 ## Final Results and Recomandation
 
-I recomend an aluminum Warren truss with 3 equal segments spanning 12 meters with a height of 2 meters. The members should have a square cross-section of 220 mm^2. Including the weight of each member the bridge meets the factor of saftey requirment of 2 and does not exceed 25mm of displacment. The final weight is 44.08 kg. 
+![Final Warren truss bridge design]({{ "/assets/images/final_bridge.jpeg" | relative_url }})
 
+*Figure 13. Final optimized aluminum Warren truss bridge design.*
+
+I recomend an aluminum Warren truss with 3 equal segments spanning 12 meters with a height of 2 meters. The members should have a square cross-section of 220 mm^2. Including the weight of each member the bridge meets the factor of saftey requirment of 2 and does not exceed 25mm of displacment. The final weight is 44.08 kg. 
 
 
 [Download Structural Calculations (PDF)]({{ "/assets/images/statics-calcs.pdf" | relative_url }})
