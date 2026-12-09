@@ -60,6 +60,44 @@ I applied the same equilibrium equations and method of joints to determine the i
 ![Warren truss method of joints]({{ "/assets/images/Warren-2.jpeg" | relative_url }})
 
 *Figure 4. Internal member force calculations for the Warren truss.*
+
+## Material Selection and Structural Mass
+
+I evaluated steel and aluminum as potential construction materials based on their yield strength, density, and required cross-sectional area.
+
+| Material Property | Steel | Aluminum |
+|---|---:|---:|
+| Yield strength (MPa) | 250 | 95 |
+| Density (kg/m³) | 7860 | 2710 |
+
+The minimum cross-sectional area was determined using the maximum internal member force and the required factor of safety of 2.0.
+
+$$
+A_{\min} = \frac{F_{\max}(FS)}{\sigma_{\text{yield}}}
+$$
+
+### Pratt Truss Material Analysis
+
+![Pratt truss material and area calculations]({{ "/assets/images/Pratt_area.jpeg" | relative_url }})
+
+*Figure 5. Minimum cross-sectional area and structural mass calculations for the Pratt truss.*
+
+### Warren Truss Material Analysis
+
+![Warren truss material and area calculations]({{ "/assets/images/Warren_area.jpeg" | relative_url }})
+
+*Figure 6. Minimum cross-sectional area and structural mass calculations for the Warren truss.*
+
+### Preliminary Structural Mass Comparison
+
+| Design | Material | Cross-Sectional Area (mm²) | Total Mass (kg) |
+|---|---|---:|---:|
+| Pratt | Steel | 90 | 66.45 |
+| Pratt | Aluminum | 236.8 | 60.28 |
+| Warren | Steel | 80 | 46.49 |
+| Warren | Aluminum | 210.5 | 42.18 |
+
+The aluminum Warren truss exhibited the lowest preliminary structural mass. Consequently, I selected this configuration for further deflection and self-weight analysis.
 ## Structural Analysis
 
 ### Assumptions and Load Distribution
