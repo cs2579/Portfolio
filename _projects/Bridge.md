@@ -17,16 +17,16 @@ imagealt: Engineering schematic of a Warren truss pedestrian bridge
  I designed and evaluated a pedestrian truss bridge spanning 12 meters. The objective was to minimize structural mass while satisfying specified loading, factor of safety, and vertical deflection requirements.
 ## Design Requirements
 
-Design Parameter | Specified Value |
-| --- | --- |
-| Bridge span | 12 m |
-| Bridge width | 2 m |
-| Truss height | 2–3 m |
-| Total pedestrian load | 30 kN |
-| Minimum factor of safety | 2.0 |
-| Maximum vertical deflection | 25 mm |
-| Support conditions | Pin and roller |
-| Structural configuration | Planar, pin-jointed truss |
+Design Parameter | Specified Value
+--- | ---
+Bridge span | 12 m
+Bridge width | 2 m
+Truss height | 2–3 m
+Total pedestrian load | 30 kN
+Minimum factor of safety | 2.0
+Maximum vertical deflection | 25 mm
+Support conditions | Pin and roller
+Structural configuration | Planar, pin-jointed truss
 
 ## Initial Design Concepts
 The inital designs were a Pratt and Warren truss each 12m in length and with a height of 2m.
