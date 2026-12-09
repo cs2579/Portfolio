@@ -9,7 +9,7 @@ technologies:
   - Material Selection
   - Engineering Design
 featured: true
-#image: /assets/images/truss-bridge.jpg
+image: /assets/images/final_bridge.jpeg
 imagealt: Engineering schematic of a Warren truss pedestrian bridge
 ---
 
