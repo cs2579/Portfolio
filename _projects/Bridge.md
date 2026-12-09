@@ -101,9 +101,12 @@ $$
 
 The aluminum Warren truss had the lowest mass. So, I selected this configuration for further deflection and self-weight analysis.
 
+## Cross-section Geometry
+I decided to do with a square cross-section with a side length of 14.5 mm. A square geometry gives relatively good resistance against bending while. As the beam is thin a more complex shape could lead to parts breaking earlier than intended.  
+
 ## Deflection Analysis
 
-The unit-load method was used to determine the maximum vertical displacement.
+The unit-load method was used to determine the vertical displacement.
 
 ![Unit-load method calculations]({{ "/assets/images/unit_method.jpeg" | relative_url }})
 
@@ -216,24 +219,10 @@ $$
 
 The revised design satisfied both the yielding factor of safety requirement and the vertical deflection limit at joint F.
 
-## Final Results and Performance Comparison
+## Final Results and Recomandation
 
-The following table summarizes the performance of the aluminum Warren truss throughout the iterative design process.
+I recomend an aluminum Warren truss with 3 equal segments spanning 12 meters with a height of 2 meters. The members should have a square cross-section of 220 mm^2. Including the weight of each member the bridge meets the factor of saftey requirment of 2 and does not exceed 25mm of displacment. The final weight is 44.08 kg. 
 
-| Performance Parameter | Initial Design | Revised Design |
-|---|---:|---:|
-| Cross-sectional area (mm²) | 210.5 | 220 |
-| Total structural mass (kg) | 42.18 | 44.08 |
-| Maximum internal force (kN) | 10.161 | 10.168 |
-| Maximum axial stress (MPa) | 48.27 | 46.22 |
-| Yielding factor of safety | 1.968 | 2.055 |
-| Vertical deflection at F (mm) | 14.92 | 14.29 |
-| Yielding requirement | Fail | Pass |
-| Deflection requirement at F | Pass | Pass |
-
-Increasing the cross-sectional area by approximately 4.51% allowed the design to satisfy the yielding requirement while reducing vertical deflection and maintaining a relatively low structural mass.
-
-Additional verification of compression member buckling and cross-sectional geometry is necessary before establishing the overall structural safety of the bridge.
 
 
 [Download Structural Calculations (PDF)]({{ "/assets/images/statics-calcs.pdf" | relative_url }})
